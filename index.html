@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Influencer Analytics Dashboard</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-slate-100 font-[Inter]">
+
+    <div class="min-h-screen flex">
+
+        <!-- ===================== -->
+        <!-- SIDEBAR -->
+        <!-- ===================== -->
+
+        <aside class="w-64 bg-slate-900 text-white hidden lg:flex flex-col">
+
+            <div class="p-6 border-b border-slate-700">
+                <h1 class="text-2xl font-bold text-pink-400">
+                    InfluencePro
+                </h1>
+                <p class="text-sm text-slate-400 mt-1">
+                    Analytics Dashboard
+                </p>
+            </div>
+
+            <nav class="flex-1 p-5">
+
+                <ul class="space-y-3">
+
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 p-3 rounded-xl bg-pink-500 hover:bg-pink-600 transition">
+                            <span>📊</span>
+                            Dashboard
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                            <span>📈</span>
+                            Analytics
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                            <span>🛍️</span>
+                            Productos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                            <span>🎯</span>
+                            Campañas
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                            <span>📱</span>
+                            Redes Sociales
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 transition">
+                            <span>⚙️</span>
+                            Configuración
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <div class="p-6 border-t border-slate-700">
+
+                <div class="flex items-center gap-3">
+
+                    <img src="https://i.pravatar.cc/80?img=5" class="w-12 h-12 rounded-full">
+
+                    <div>
+
+                        <h3 class="font-semibold">
+                            Ana García
+                        </h3>
+
+                        <p class="text-xs text-slate-400">
+                            Marketing Manager
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- ===================== -->
+        <!-- CONTENIDO -->
+        <!-- ===================== -->
+
+        <div class="flex-1">
+
+            <!-- NAVBAR -->
+
+            <header class="bg-white shadow-sm">
+
+                <div class="px-8 py-5 flex justify-between items-center">
+
+                    <div>
+
+                        <h2 class="text-3xl font-bold text-slate-800">
+                            Dashboard
+                        </h2>
+
+                        <p class="text-slate-500">
+                            Bienvenido de nuevo 👋
+                        </p>
+
+                    </div>
+
+                    <div class="flex items-center gap-5">
+
+                        <input type="text" placeholder="Buscar..."
+                            class="hidden md:block border rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-500">
+
+                        <button class="text-2xl">
+                            🔔
+                        </button>
+
+                        <img src="https://i.pravatar.cc/100?img=5"
+                            class="w-11 h-11 rounded-full border-2 border-pink-500">
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- MAIN -->
+
+            <main class="p-8">
+
+                <!-- ===================== -->
+                <!-- KPIs -->
+                <!-- ===================== -->
+
+                <section>
+
+                    <h2 class="text-2xl font-bold text-slate-700 mb-6">
+                        Resumen General
+                    </h2>
+
+                    <!-- AQUÍ CONTINUARÁ LA PARTE 2 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                        <!-- Card 1 -->
+
+                        <article class="card bg-white rounded-2xl shadow p-6">
+
+                            <div class="flex justify-between items-center mb-4">
+
+                                <div
+                                    class="w-14 h-14 rounded-xl bg-green-100 flex items-center justify-center text-2xl">
+                                    💰
+                                </div>
+
+                                <span class="text-green-600 font-semibold">
+                                    +12%
+                                </span>
+
+                            </div>
+
+                            <p class="text-slate-500">
+                                Ingresos Totales
+                            </p>
+
+                            <h3 class="text-3xl font-bold mt-2">
+                                €18.540
+                            </h3>
+
+                            <p class="text-sm text-slate-400 mt-3">
+                                Comparado con el mes anterior
+                            </p>
+
+                        </article>
+
+                        <!-- Card 2 -->
+
+                        <article class="card bg-white rounded-2xl shadow p-6">
+
+                            <div class="flex justify-between items-center mb-4">
+
+                                <div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center text-2xl">
+                                    📈
+                                </div>
+
+                                <span class="text-green-600 font-semibold">
+                                    +8%
+                                </span>
+
+                            </div>
+
+                            <p class="text-slate-500">
+                                Conversiones
+                            </p>
+
+                            <h3 class="text-3xl font-bold mt-2">
+                                842
+                            </h3>
+
+                            <p class="text-sm text-slate-400 mt-3">
+                                Ventas generadas
+                            </p>
+
+                        </article>
+
+                        <!-- Card 3 -->
+
+                        <article class="card bg-white rounded-2xl shadow p-6">
+
+                            <div class="flex justify-between items-center mb-4">
+
+                                <div class="w-14 h-14 rounded-xl bg-pink-100 flex items-center justify-center text-2xl">
+                                    ❤️
+                                </div>
+
+                                <span class="text-green-600 font-semibold">
+                                    +1.4%
+                                </span>
+
+                            </div>
+
+                            <p class="text-slate-500">
+                                Engagement
+                            </p>
+
+                            <h3 class="text-3xl font-bold mt-2">
+                                6.2%
+                            </h3>
+
+                            <p class="text-sm text-slate-400 mt-3">
+                                Interacción media
+                            </p>
+
+                        </article>
+
+                        <!-- Card 4 -->
+
+                        <article class="card bg-white rounded-2xl shadow p-6">
+
+                            <div class="flex justify-between items-center mb-4">
+
+                                <div
+                                    class="w-14 h-14 rounded-xl bg-yellow-100 flex items-center justify-center text-2xl">
+                                    💵
+                                </div>
+
+                                <span class="text-green-600 font-semibold">
+                                    +5%
+                                </span>
+
+                            </div>
+
+                            <p class="text-slate-500">
+                                Comisiones
+                            </p>
+
+                            <h3 class="text-3xl font-bold mt-2">
+                                €2.781
+                            </h3>
+
+                            <p class="text-sm text-slate-400 mt-3">
+                                Beneficio del mes
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- ============================= -->
+                <!-- DRIVERS -->
+                <!-- ============================= -->
+
+                <section class="mt-12">
+
+                    <div class="flex justify-between items-center mb-6">
+
+                        <h2 class="text-2xl font-bold text-slate-700">
+                            Rendimiento por Plataforma
+                        </h2>
+
+                        <button class="bg-pink-500 text-white px-5 py-2 rounded-xl hover:bg-pink-600 transition">
+                            Ver informe
+                        </button>
+
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                        <!-- Plataformas -->
+
+                        <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+
+                            <!-- Instagram -->
+
+                            <article class="card bg-white rounded-2xl shadow p-6">
+
+                                <div class="flex justify-between">
+
+                                    <h3 class="font-bold text-xl">
+                                        Instagram
+                                    </h3>
+
+                                    <span class="text-pink-500 text-3xl">
+                                        📸
+                                    </span>
+
+                                </div>
+
+                                <div class="mt-6 space-y-4">
+
+                                    <div>
+
+                                        <div class="flex justify-between mb-1">
+                                            <span>Engagement</span>
+                                            <span>84%</span>
+                                        </div>
+
+                                        <div class="w-full bg-slate-200 rounded-full h-2">
+                                            <div class="bg-pink-500 h-2 rounded-full w-[84%]"></div>
+                                        </div>
+
+                                    </div>
+
+                                    <div>
+
+                                        <div class="flex justify-between mb-1">
+                                            <span>Conversión</span>
+                                            <span>72%</span>
+                                        </div>
+
+                                        <div class="w-full bg-slate-200 rounded-full h-2">
+                                            <div class="bg-blue-500 h-2 rounded-full w-[72%]"></div>
+                                        </div>
+
+                                    </div>
+
+                                    <div>
+
+                                        <div class="flex justify-between">
+                                            <span>Ventas</span>
+                                            <strong>412</strong>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                            <!-- TikTok -->
+
+                            <article class="card bg-white rounded-2xl shadow p-6">
+
+                                <div class="flex justify-between">
+
+                                    <h3 class="font-bold text-xl">
+                                        TikTok
+                                    </h3>
+
+                                    <span class="text-3xl">
+                                        🎵
+                                    </span>
+
+                                </div>
+
+                                <div class="mt-6 space-y-4">
+
+                                    <div>
+
+                                        <div class="flex justify-between mb-1">
+                                            <span>Engagement</span>
+                                            <span>91%</span>
+                                        </div>
+
+                                        <div class="w-full bg-slate-200 rounded-full h-2">
+                                            <div class="bg-black h-2 rounded-full w-[91%]"></div>
+                                        </div>
+
+                                    </div>
+
+                                    <div>
+
+                                        <div class="flex justify-between mb-1">
+                                            <span>Conversión</span>
+                                            <span>68%</span>
+                                        </div>
+
+                                        <div class="w-full bg-slate-200 rounded-full h-2">
+                                            <div class="bg-green-500 h-2 rounded-full w-[68%]"></div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="flex justify-between">
+                                        <span>Ventas</span>
+                                        <strong>265</strong>
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                        <!-- Mejor plataforma -->
+
+                        <aside
+                            class="bg-gradient-to-br from-pink-500 to-purple-600 text-white rounded-2xl p-8 shadow-lg">
+
+                            <h3 class="text-2xl font-bold">
+                                ⭐ Mejor Plataforma
+                            </h3>
+
+                            <p class="mt-3 text-pink-100">
+                                Instagram lidera este mes.
+                            </p>
+
+                            <div class="mt-8 space-y-5">
+
+                                <div class="flex justify-between">
+                                    <span>ROI</span>
+                                    <strong>215%</strong>
+                                </div>
+
+                                <div class="flex justify-between">
+                                    <span>Ingresos</span>
+                                    <strong>€20.500</strong>
+                                </div>
+
+                                <div class="flex justify-between">
+                                    <span>Ventas</span>
+                                    <strong>412</strong>
+                                </div>
+
+                                <div class="flex justify-between">
+                                    <span>Engagement</span>
+                                    <strong>8.4%</strong>
+                                </div>
+
+                            </div>
+
+                        </aside>
+
+                    </div>
+
+                </section>
+
+                <!-- LA PARTE 3 CONTINÚA DESDE AQUÍ -->
+                <!-- ============================= -->
+                <!-- TABLAS -->
+                <!-- ============================= -->
+
+                <section class="mt-12 grid grid-cols-1 xl:grid-cols-2 gap-8">
+
+                    <!-- Productos -->
+
+                    <article class="bg-white rounded-2xl shadow">
+
+                        <div class="p-6 border-b">
+                            <h2 class="text-xl font-bold text-slate-700">
+                                Productos Más Vendidos
+                            </h2>
+                        </div>
+
+                        <div class="overflow-x-auto">
+
+                            <table class="w-full">
+
+                                <thead class="bg-slate-50">
+
+                                    <tr class="text-left">
+
+                                        <th class="p-4">Producto</th>
+                                        <th class="p-4">Precio</th>
+                                        <th class="p-4">Ventas</th>
+                                        <th class="p-4">ROI</th>
+
+                                    </tr>
+
+                                </thead>
+
+                                <tbody>
+
+                                    <tr class="border-t hover:bg-slate-50">
+
+                                        <td class="p-4 font-medium">Curso Marketing</td>
+                                        <td class="p-4">€99</td>
+                                        <td class="p-4">412</td>
+                                        <td class="p-4 text-green-600 font-bold">215%</td>
+
+                                    </tr>
+
+                                    <tr class="border-t hover:bg-slate-50">
+
+                                        <td class="p-4 font-medium">Plantillas Canva</td>
+                                        <td class="p-4">€35</td>
+                                        <td class="p-4">890</td>
+                                        <td class="p-4 text-green-600 font-bold">180%</td>
+
+                                    </tr>
+
+                                    <tr class="border-t hover:bg-slate-50">
+
+                                        <td class="p-4 font-medium">Mentoría Premium</td>
+                                        <td class="p-4">€250</td>
+                                        <td class="p-4">92</td>
+                                        <td class="p-4 text-green-600 font-bold">310%</td>
+
+                                    </tr>
+
+                                    <tr class="border-t hover:bg-slate-50">
+
+                                        <td class="p-4 font-medium">Ebook Instagram</td>
+                                        <td class="p-4">€19</td>
+                                        <td class="p-4">1500</td>
+                                        <td class="p-4 text-green-600 font-bold">165%</td>
+
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Campañas -->
+
+                    <article class="bg-white rounded-2xl shadow">
+
+                        <div class="p-6 border-b">
+
+                            <h2 class="text-xl font-bold text-slate-700">
+                                Campañas Activas
+                            </h2>
+
+                        </div>
+
+                        <div class="overflow-x-auto">
+
+                            <table class="w-full">
+
+                                <thead class="bg-slate-50">
+
+                                    <tr>
+
+                                        <th class="p-4 text-left">Campaña</th>
+                                        <th class="p-4 text-left">Red</th>
+                                        <th class="p-4 text-left">Estado</th>
+
+                                    </tr>
+
+                                </thead>
+
+                                <tbody>
+
+                                    <tr class="border-t">
+
+                                        <td class="p-4">Black Friday</td>
+                                        <td class="p-4">Instagram</td>
+                                        <td class="p-4">
+                                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                                Activa
+                                            </span>
+                                        </td>
+
+                                    </tr>
+
+                                    <tr class="border-t">
+
+                                        <td class="p-4">Verano 2026</td>
+                                        <td class="p-4">TikTok</td>
+                                        <td class="p-4">
+                                            <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm">
+                                                Pausada
+                                            </span>
+                                        </td>
+
+                                    </tr>
+
+                                    <tr class="border-t">
+
+                                        <td class="p-4">Navidad</td>
+                                        <td class="p-4">YouTube</td>
+                                        <td class="p-4">
+                                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">
+                                                Programada
+                                            </span>
+                                        </td>
+
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+                <!-- ============================= -->
+                <!-- GRÁFICO -->
+                <!-- ============================= -->
+
+                <section class="mt-12">
+
+                    <article class="bg-white rounded-2xl shadow p-8">
+
+                        <h2 class="text-xl font-bold text-slate-700 mb-8">
+                            Ventas por Plataforma
+                        </h2>
+
+                        <div class="flex justify-around items-end h-72">
+
+                            <div class="text-center">
+
+                                <div class="bg-pink-500 rounded-t-lg w-16 h-56"></div>
+
+                                <p class="mt-3 font-semibold">
+                                    Instagram
+                                </p>
+
+                            </div>
+
+                            <div class="text-center">
+
+                                <div class="bg-black rounded-t-lg w-16 h-44"></div>
+
+                                <p class="mt-3 font-semibold">
+                                    TikTok
+                                </p>
+
+                            </div>
+
+                            <div class="text-center">
+
+                                <div class="bg-red-500 rounded-t-lg w-16 h-36"></div>
+
+                                <p class="mt-3 font-semibold">
+                                    YouTube
+                                </p>
+
+                            </div>
+
+                            <div class="text-center">
+
+                                <div class="bg-blue-500 rounded-t-lg w-16 h-24"></div>
+
+                                <p class="mt-3 font-semibold">
+                                    Facebook
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+                <!-- ============================= -->
+                <!-- ACTIVIDAD -->
+                <!-- ============================= -->
+
+                <section class="mt-12">
+
+                    <article class="bg-white rounded-2xl shadow p-8">
+
+                        <h2 class="text-xl font-bold mb-6">
+                            Actividad Reciente
+                        </h2>
+
+                        <div class="space-y-5">
+
+                            <div class="flex justify-between border-b pb-4">
+
+                                <div>
+
+                                    <h3 class="font-semibold">
+                                        Nueva venta realizada
+                                    </h3>
+
+                                    <p class="text-slate-500 text-sm">
+                                        Curso Marketing Digital
+                                    </p>
+
+                                </div>
+
+                                <span class="text-green-600 font-bold">
+                                    +€99
+                                </span>
+
+                            </div>
+
+                            <div class="flex justify-between border-b pb-4">
+
+                                <div>
+
+                                    <h3 class="font-semibold">
+                                        Nueva colaboración
+                                    </h3>
+
+                                    <p class="text-slate-500 text-sm">
+                                        Marca deportiva
+                                    </p>
+
+                                </div>
+
+                                <span class="text-blue-600">
+                                    Confirmada
+                                </span>
+
+                            </div>
+
+                            <div class="flex justify-between">
+
+                                <div>
+
+                                    <h3 class="font-semibold">
+                                        Campaña finalizada
+                                    </h3>
+
+                                    <p class="text-slate-500 text-sm">
+                                        Promoción Primavera
+                                    </p>
+
+                                </div>
+
+                                <span class="text-slate-500">
+                                    Ayer
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+                <!-- ============================= -->
+                <!-- FOOTER -->
+                <!-- ============================= -->
+
+                <footer class="mt-12 text-center text-slate-500 pb-10">
+
+                    <p>
+                        © 2026 InfluencePro Dashboard
+                    </p>
+
+                    <p class="text-sm mt-2">
+                        Proyecto realizado con HTML + Tailwind CSS
+                    </p>
+
+                </footer>
+
+            </main>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

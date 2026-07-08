@@ -1,0 +1,28 @@
+body{
+    font-family: 'Inter', sans-serif;
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#cbd5e1;
+    border-radius:999px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f1f5f9;
+}
+
+/* Animación reutilizable */
+
+.card{
+    transition:all .3s ease;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
